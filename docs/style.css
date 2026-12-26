@@ -92,6 +92,7 @@ h1 span{position:absolute;left:var(--pad);white-space:nowrap}.l1{bottom:calc(100
 
 /* tell it to the duck */
 .contact{position:relative;overflow:hidden;padding-top:clamp(76px,9vw,150px)}.cg{display:grid;grid-template-columns:1fr minmax(0,560px);gap:50px 6vw;position:relative;z-index:1}
+.life{position:absolute;inset:auto 0 0;width:100%;height:min(100%,760px);pointer-events:none;color:rgb(12 46 54/.13);-webkit-mask-image:linear-gradient(transparent,#000 45%);mask-image:linear-gradient(transparent,#000 45%)}
 .contact h2{font-size:clamp(46px,7vw,112px);font-weight:800;letter-spacing:-.035em}.ch>p{font-size:clamp(19px,1.5vw,23px);line-height:1.45;font-weight:500;margin:22px 0 26px;max-width:32ch}
 .ways li{display:flex;align-items:center;gap:14px;font:600 clamp(20px,1.7vw,26px)/1.2 var(--d)}.ways a{text-underline-offset:6px;text-decoration-thickness:2px;min-height:48px;display:inline-flex;align-items:center}.copy{border:0;background:rgb(255 255 255/.55);color:var(--ink);font:600 15px/1 var(--b);min-height:44px;padding:0 16px;border-radius:22px;cursor:pointer}.copy:hover{background:#fff}
 form{background:#fff;border-radius:clamp(26px,2.8vw,42px);padding:clamp(22px,2.6vw,42px);display:grid;gap:22px;align-self:start}fieldset{border:0;padding:0;min-width:0}legend,.fld>span{font-weight:600;font-size:17px;display:block;margin-bottom:9px;padding:0}
@@ -99,6 +100,7 @@ form{background:#fff;border-radius:clamp(26px,2.8vw,42px);padding:clamp(22px,2.6
 .fld input,.fld textarea{width:100%;font:400 18px/1.45 var(--b);color:var(--ink);border:2px solid #A9C5CC;border-radius:16px;padding:13px 16px;background:#fff;resize:vertical}.fld input:focus,.fld textarea:focus{outline:0;border-color:var(--ink)}
 .note{font-size:15px;color:var(--mid)}.note .copy{background:var(--water);margin-left:6px}
 .listen{position:absolute;left:calc(50% - 29.5vw);bottom:0;width:min(38vw,560px);overflow:visible}.contact .body{fill:#FBE08A}.contact .shade,.contact .wing,.contact .feet{display:none}.tilt{transform-origin:60px 0;transform:rotate(var(--tilt,-5deg));transition:transform .9s var(--ease)}.listen .eye{animation:bl 5.2s infinite}.listen.talk .b2{animation:beak .5s 3}
+@media(min-width:1001px) and (max-width:1400px){.listen{width:34.8vw;left:calc(100vw - var(--pad) - 574px - 31.1vw)}}
 footer{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:4px 34px;justify-content:space-between;align-items:center;padding-block:clamp(60px,8vw,120px) 26px;font-size:16px;font-weight:500}footer a{display:inline-flex;align-items:center;min-height:44px;margin-left:24px}footer a:first-child{margin-left:0}
 
 .rise{opacity:0;transform:translateY(30px)}.rise.in{opacity:1;transform:none;transition:opacity .7s,transform .9s var(--ease)}
