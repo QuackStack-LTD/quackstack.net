@@ -11,4 +11,6 @@ It is made for GitHub Pages: Settings → Pages → Deploy from a branch → `ma
 - `CNAME` for `www`: `quackstack-ltd.github.io`
 - leave `MX` and `TXT` as they are, they are for the mail
 
+After a change in `style.css` or `app.js`, change the number after `?v=` in the HTML files, or visitors keep the old file from their browser's cache with the new page.
+
 The contact form opens the visitor's own mail app with the letter written, since Pages cannot send mail.
